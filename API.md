@@ -1,10 +1,11 @@
+## API Example
 Initialize apihook class with username and password. 
 
 `````java
 ApiHook api = new ApiHook("username", "password");
 `````
 
-Load and login byod page.
+Load and login into the byod page.
 
 `````java
 api.loadPage();
@@ -29,3 +30,12 @@ for (ContentObject co: api.getCourseContent("6594660")) {
 	System.out.println("Size: " + co.subContent.size());
 }
 `````
+
+## Objects
+CourseObject:
+String ID - Course ID
+String name - Course display name
+
+ContentObject:
+String name - Content display name
+List<String> subContent - Sub content
