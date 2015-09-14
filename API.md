@@ -31,6 +31,16 @@ for (ContentObject co: api.getCourseContent("Course ID")) {
 }
 `````
 
+Get locker content. Requires boolean value to give display preview link if possible.
+
+`````java
+System.out.println("Locker Content:");
+for (LockerObject lo: api.getLocker(false)) {
+	System.out.println("Name: " + lo.name);
+	System.out.println("Link: " + lo.link);
+}
+`````
+
 ## Objects
 
 **CourseObject:**
@@ -43,3 +53,9 @@ String name - Course display name<br />
 
 String name - Content display name<br />
 List<String> subContent - Sub content<br />
+
+
+**LockerObject:**
+
+String name - File name<br />
+String link - File link<br />
