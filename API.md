@@ -25,7 +25,7 @@ Get course content. Requires course ID.
 
 `````java
 System.out.println("Course Content:");
-for (ContentObject co: api.getCourseContent("6594660")) {
+for (ContentObject co: api.getCourseContent("Course ID")) {
 	System.out.println("Name: " + co.name);
 	System.out.println("Size: " + co.subContent.size());
 }
