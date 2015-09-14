@@ -33,14 +33,13 @@ for (ContentObject co: api.getCourseContent("6594660")) {
 
 ## Objects
 
-CourseObject:
+**CourseObject:**
 
-String ID - Course ID
+String ID - Course ID<br />
+String name - Course display name<br />
 
-String name - Course display name
 
-ContentObject:
+**ContentObject:**
 
-String name - Content display name
-
-List<String> subContent - Sub content
+String name - Content display name<br />
+List<String> subContent - Sub content<br />
