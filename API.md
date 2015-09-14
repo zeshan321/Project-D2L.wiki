@@ -5,7 +5,7 @@ Initialize apihook class with username and password.
 ApiHook api = new ApiHook("username", "password");
 `````
 
-Load and login into the byod page. Does not need to be called more then once unless cookies are cleared or apihook is reinitialized.
+Loads the byod page. Does not need to be called more then once unless cookies are cleared or apihook is reinitialized.
 
 `````java
 api.loadPage();
