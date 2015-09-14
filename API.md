@@ -32,10 +32,15 @@ for (ContentObject co: api.getCourseContent("6594660")) {
 `````
 
 ## Objects
+
 CourseObject:
+
 String ID - Course ID
+
 String name - Course display name
 
 ContentObject:
+
 String name - Content display name
+
 List<String> subContent - Sub content
