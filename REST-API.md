@@ -6,8 +6,14 @@ If the request succeeds, the server returns the HTTP 200 OK status code along wi
 ```json
 {
   "data": [
-    "{\"name\":\" COURSE NAME\",\"ID\":\"COURSE ID\"}",
-    "{\"name\":\" COURSE NAME\",\"ID\":\"COURSE ID\"}"
+    {
+      "name": "Course name",
+      "ID": "Course ID"
+    },
+    {
+      "name": "Course name",
+      "ID": "Course ID"
+    }
   ],
   "status": "success"
 }
@@ -23,8 +29,14 @@ If the request succeeds, the server returns the HTTP 200 OK status code along wi
 ```json
 {
   "data": [
-    "{\"name\":\"COURSE CONTENT\",\"subContent\":[\"SUB-CONTENT\"]}",
-    "{\"name\":\"COURSE CONTENT\",\"subContent\":[\"SUB-CONTENT\"]}"
+    {
+      "name": "Content name",
+      "subContent": ["Sub content"]
+    },
+    {
+      "name": "Content name",
+      "subContent": ["Sub content"]
+    }
   ],
   "status": "success"
 }
@@ -40,8 +52,14 @@ If the request succeeds, the server returns the HTTP 200 OK status code along wi
 ```json
 {
   "data": [
-    "{\"name\":\"FILE NAME\",\"link\":\"FILE LINK\"}",
-     "{\"name\":\"FILE NAME\",\"link\":\"FILE LINK\"}"
+    {
+      "name": "File name",
+      "link": "File link"
+    },
+    {
+      "name": "File name",
+      "link": "File link"
+    }
   ],
   "status": "success"
 }
