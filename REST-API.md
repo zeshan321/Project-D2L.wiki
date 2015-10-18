@@ -24,6 +24,7 @@ If the request succeeds, the server returns the HTTP 200 OK status code along wi
 {
   "data": [
     "{\"name\":\"COURSE CONTENT\",\"subContent\":[\"SUB-CONTENT\"]}",
+    "{\"name\":\"COURSE CONTENT\",\"subContent\":[\"SUB-CONTENT\"]}"
   ],
   "status": "success"
 }
