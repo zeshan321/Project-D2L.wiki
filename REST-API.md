@@ -56,7 +56,7 @@ If the request fails, the server returns the HTTP 200 OK status code along with 
   "status": "failed"
 }
 ```
-This means that the user or password is incorrect.
+This means that the username or password is incorrect.
 
 ```json
 {
