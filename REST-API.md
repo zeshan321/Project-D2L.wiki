@@ -1,6 +1,6 @@
 # Course data:
 
-`http://159.203.7.227:8001/data?user=USERNAME&pass=PASSWORD&type=course`
+`http://159.203.7.227:8080/data?user=USERNAME&pass=PASSWORD&type=course`
 
 If the request succeeds, the server returns the HTTP 200 OK status code along with any metadata:
 ```json
@@ -21,7 +21,7 @@ If the request succeeds, the server returns the HTTP 200 OK status code along wi
 
 # Content data:
 
-`http://159.203.7.227:8001/data?user=USERNAME&pass=PASSWORD&type=content&courseid=COURSEID`
+`http://159.203.7.227:8080/data?user=USERNAME&pass=PASSWORD&type=content&courseid=COURSEID`
 
 Requires course ID.
 
@@ -44,7 +44,7 @@ If the request succeeds, the server returns the HTTP 200 OK status code along wi
 
 # Locker data:
 
-`http://159.203.7.227:8001/data?user=USERNAME&pass=PASSWORD&type=locker&linkpreview=TRUE OR FALSE`
+`http://159.203.7.227:8080/data?user=USERNAME&pass=PASSWORD&type=locker&linkpreview=TRUE OR FALSE`
 
 Requires linkpreview. True or false.
 
