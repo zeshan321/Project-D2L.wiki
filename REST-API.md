@@ -67,7 +67,9 @@ If the request succeeds, the server returns the HTTP 200 OK status code along wi
 
 # Notification data:
 
-`http://159.203.7.227:8080/data?user=USERNAME&pass=PASSWORD&type=notifications`
+`http://159.203.7.227:8080/data?user=USERNAME&pass=PASSWORD&type=notifications&courseid=COURSEID`
+
+Requires course ID.
 
 If the request succeeds, the server returns the HTTP 200 OK status code along with any metadata:
 ```json
