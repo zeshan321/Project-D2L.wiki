@@ -41,6 +41,16 @@ for (LockerObject lo: api.getLocker(false)) {
 }
 `````
 
+Get notifications.
+
+`````java
+System.out.println("Notifications:");
+for (NotificationObject no: hook.getNotifications()) {
+	System.out.println("Title: " + object.title);
+	System.out.println("Desc: " + object.desc);
+	System.out.println("Date: " + object.date);
+}
+`````
 ## Objects
 
 **CourseObject:**
@@ -59,3 +69,10 @@ List<String> subContent - Sub content<br />
 
 String name - File name<br />
 String link - File link<br />
+
+
+**NotificationObject:**
+
+String title - Notification title<br />
+String desc - Notification desc<br />
+String date - Notification date<br />
