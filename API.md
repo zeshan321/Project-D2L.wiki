@@ -41,11 +41,11 @@ for (LockerObject lo: api.getLocker(false)) {
 }
 `````
 
-Get notifications.
+Get notifications. Requires course ID.
 
 `````java
 System.out.println("Notifications:");
-for (NotificationObject no: hook.getNotifications()) {
+for (NotificationObject no: hook.getNotifications("Course ID")) {
 	System.out.println("Title: " + object.title);
 	System.out.println("Desc: " + object.desc);
 	System.out.println("Date: " + object.date);
