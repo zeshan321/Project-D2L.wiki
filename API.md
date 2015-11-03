@@ -41,7 +41,7 @@ for (LockerObject lo: api.getLocker(false)) {
 }
 `````
 
-Get notifications. Requires course ID.
+Get notifications. Requires course ID? D2L requires a course id for notifications but still works without it. You can put a random number if needed.
 
 `````java
 System.out.println("Notifications:");
