@@ -69,7 +69,7 @@ If the request succeeds, the server returns the HTTP 200 OK status code along wi
 
 `http://159.203.7.227:8080/data?user=USERNAME&pass=PASSWORD&type=notifications&courseid=COURSEID`
 
-Requires course ID.
+Requires course ID? D2L requires a course id for notifications but still works without it. You can put a random number if needed.
 
 If the request succeeds, the server returns the HTTP 200 OK status code along with any metadata:
 ```json
