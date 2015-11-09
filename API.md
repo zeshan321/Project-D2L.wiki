@@ -1,8 +1,8 @@
 ## API Example
-Initialize apihook class with username and password. 
+Initialize D2LHook class with username and password. 
 
 `````java
-ApiHook api = new ApiHook("username", "password");
+D2LHook api = new D2LHook("username", "password");
 `````
 
 Loads the byod page. Does not need to be called more then once unless cookies are cleared or apihook is reinitialized.
